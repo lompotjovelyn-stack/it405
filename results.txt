@@ -1,0 +1,28 @@
+=== STEP 3: TRUTH TABLES ===
+my_and(False, False) -> False
+my_and(False, True) -> False
+my_and(True, False) -> False
+my_and(True, True) -> True
+my_or(False, False) -> False
+my_or(False, True) -> True
+my_or(True, False) -> True
+my_or(True, True) -> True
+my_not(False) -> True
+my_not(True) -> False
+my_implies(False, False) -> True
+my_implies(False, True) -> True
+my_implies(True, False) -> False
+my_implies(True, True) -> True
+
+=== STEP 5: EVALUATE TESTS (6+ EXPRESSIONS) ===
+Test 1: ('and', True, False) => False
+Test 2: ('or', False, True) => True
+Test 3: ('not', True) => False
+Test 4: ('implies', True, False) => False
+Test 5: ('implies', False, False) => True
+Test 6: ('and', ('or', False, True), ('not', False)) => True
+Test 7: ('not', ('implies', ('or', True, False), ('implies', False, False))) => False
+
+=== STEP 6/7: SHORT-CIRCUIT TEST ===
+Error type: ZeroDivisionError
+Error message: division by zero

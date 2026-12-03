@@ -1,0 +1,1 @@
+Step 7 failed with a ZeroDivisionError because evaluate evaluates its arguments before calling my_or, causing 1/0 to run even though the left side is True. This shows that our evaluator does not use short-circuit evaluation like Python's built-in or operator. Python's built-in or stops early when the left side is True, so the right side with 1/0 is skipped.
